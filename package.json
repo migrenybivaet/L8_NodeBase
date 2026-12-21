@@ -1,0 +1,30 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №8. Node.js: dotenv, os, fs, bcrypt, nodemon и собственные модули",
+  "main": "index.js",
+  "scripts": {
+    "start": "dotenv -e .env.development -e .env -- nodemon index.js",
+    "build": "dotenv -e .env.production -e .env -- node index.js",
+    "deploy": "dotenv -e .env.domain -e .env -- node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "dotenv",
+    "os",
+    "fs",
+    "bcrypt",
+    "nodemon"
+  ],
+  "author": "Алексин Даниил",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^11.1.0",
+    "nodemon": "^3.1.14"
+  }
+}
